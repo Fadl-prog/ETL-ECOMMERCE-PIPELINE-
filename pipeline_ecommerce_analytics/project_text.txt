@@ -1,0 +1,56 @@
+🛒 Projet : E-commerce Analytics Pipeline
+
+C’est l’évolution naturelle de ton projet de ventes.
+
+Tu gardes :
+
+ETL
+pandas
+SQLAlchemy
+analytics
+
+mais avec une vraie architecture relationnelle.
+
+🎯 Objectif
+
+Construire un pipeline qui :
+
+charge des données e-commerce
+nettoie et transforme les données avec pandas
+stocke les données dans une base SQL via SQLAlchemy
+génère des tables analytiques
+📁 Structure
+ecommerce_pipeline/
+│
+├── data/
+│   ├── customers.csv
+│   ├── products.csv
+│   └── orders.csv
+│
+├── models/
+│   └── db_models.py
+│
+├── pipeline/
+│   ├── extract.py
+│   ├── transform.py
+│   └── load.py
+│
+└── main.py
+🧱 Base SQL (important)
+Table customers
+id
+name
+email
+city
+Table products
+id
+name
+category
+price
+stock
+Table orders
+id
+customer_id
+product_id
+quantity
+order_date
