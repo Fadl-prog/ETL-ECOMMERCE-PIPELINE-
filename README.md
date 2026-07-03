@@ -1,4 +1,4 @@
-# ETL-ECOMMERCE-PIPELINE-
+# ETL-ECOMMERCE-MINI-PIPELINE
 
 Retail / E-commerce ETL Pipeline  
 Project Description  
